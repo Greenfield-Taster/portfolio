@@ -20,8 +20,7 @@ export function About() {
             <code>
               <span className="about__code-key">const</span> anastasiia = {'{'}{'\n'}
               {'  '}available: <span className="about__code-bool">true</span>,{'\n'}
-              {'  '}location: <Str>Europe</Str>,{'\n'}
-              {'  '}workPermit: <Str>{profile.workAuthorization}</Str>,{'\n'}
+              {'  '}location: <Str>{profile.location}</Str>,{'\n'}
               {'  '}focus: <Str>React &amp; Node</Str>,{'\n'}
               {'  '}languages: {'{'}{'\n'}
               {english && <>{'    '}english: <Str>{english.level}</Str>,{'\n'}</>}

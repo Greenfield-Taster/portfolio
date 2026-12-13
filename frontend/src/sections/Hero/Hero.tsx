@@ -27,7 +27,7 @@ export function Hero() {
           <span className="hero__pulse" aria-hidden="true" />
           <span>{profile.availability}</span>
           <span className="hero__divider" aria-hidden="true" />
-          <span>{profile.workAuthorization}</span>
+          <span>{profile.location}</span>
         </p>
         <p className="hero__greeting">Hi, I&rsquo;m</p>
         <h1 className="hero__name">

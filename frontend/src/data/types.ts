@@ -47,7 +47,7 @@ export interface Profile {
   roles: string[]
   tagline: string
   availability: string
-  workAuthorization: string
+  location: string
   intro: string
   lede: string
   email: string

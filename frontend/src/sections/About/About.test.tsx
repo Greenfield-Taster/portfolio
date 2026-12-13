@@ -14,14 +14,9 @@ describe('About', () => {
     expect(screen.getByText(/B2 — Duolingo certified/)).toBeInTheDocument()
   })
 
-  it('states the work authorization', () => {
+  it('states her current location in Germany', () => {
     render(<About />)
-    expect(screen.getByText(new RegExp(profile.workAuthorization, 'i'))).toBeInTheDocument()
-  })
-
-  it('says where she works without pinning her to a street address', () => {
-    render(<About />)
-    expect(screen.getByText(/Europe/)).toBeInTheDocument()
+    expect(screen.getByText(new RegExp(profile.location, 'i'))).toBeInTheDocument()
   })
 
   it('lists both schools, each as its own item', () => {
