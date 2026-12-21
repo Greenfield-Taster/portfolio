@@ -43,7 +43,7 @@ describe('Projects', () => {
     const launchkit = projects.find((p) => p.id === 'launchkit')!
     const card = screen.getAllByTestId('project-card')[projects.indexOf(launchkit)]
 
-    expect(within(card).getByRole('link', { name: /npm/i })).toHaveAttribute(
+    expect(within(card).getByRole('link', { name: /^npm$/i })).toHaveAttribute(
       'href',
       launchkit.links.npm
     )

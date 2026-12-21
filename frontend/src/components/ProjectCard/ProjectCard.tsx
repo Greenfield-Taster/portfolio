@@ -51,6 +51,11 @@ export function ProjectCard({ project }: { project: Project }) {
                 npm
               </a>
             )}
+            {project.links.extra?.map((item) => (
+              <a key={item.href} href={item.href} target="_blank" rel="noreferrer">
+                {item.label}
+              </a>
+            ))}
           </p>
         </footer>
       </div>

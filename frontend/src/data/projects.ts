@@ -65,6 +65,12 @@ export const projects: Project[] = [
     links: {
       repo: 'https://github.com/Greenfield-Taster/LaunchKit-Shop',
       npm: 'https://www.npmjs.com/package/@greenfield-taster/launchkit-shop',
+      extra: [
+        {
+          label: 'Landing (npm)',
+          href: 'https://www.npmjs.com/package/@greenfield-taster/launchkit-landing',
+        },
+      ],
     },
   },
 ]
