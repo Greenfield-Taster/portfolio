@@ -7,7 +7,7 @@ export const stackGroups: StackGroup[] = [
     glyph: 'layout',
     level: 'expert',
     items: [
-      'React 19', 'Redux Toolkit', 'Vue.js', 'Three.js', 'Tailwind CSS',
+      'React 19', 'Next.js', 'Redux Toolkit', 'Vue.js', 'Three.js', 'Tailwind CSS',
       'SCSS/BEM', 'Material UI', 'shadcn/ui', 'Radix UI', 'Framer Motion', 'i18next',
     ],
   },
@@ -22,21 +22,21 @@ export const stackGroups: StackGroup[] = [
     ],
   },
   {
-    id: 'languages',
-    title: 'Languages',
-    glyph: 'braces',
-    level: 'expert',
-    items: ['JavaScript', 'TypeScript', 'HTML5', 'CSS3', 'SQL'],
-  },
-  {
     id: 'data-devops',
     title: 'Databases & DevOps',
     glyph: 'database',
     level: 'advanced',
     items: [
       'PostgreSQL', 'MongoDB', 'Docker', 'Git', 'GitHub Actions',
-      'Azure', 'Vite', 'Webpack', 'ESLint', 'Postman', 'Figma',
+      'Cloudflare Workers', 'Azure', 'Vite', 'Webpack', 'Vitest', 'Playwright', 'ESLint', 'Postman', 'Figma',
     ],
+  },
+  {
+    id: 'languages',
+    title: 'Languages',
+    glyph: 'braces',
+    level: 'expert',
+    items: ['JavaScript', 'TypeScript', 'HTML5', 'CSS3', 'SQL'],
   },
   {
     id: 'ai',

@@ -3,6 +3,7 @@ $mark-width: 12px;
 .section {
   position: relative;
   overflow: clip;
+  scroll-margin-top: 84px;
   padding-block: var(--section-top) var(--space-9);
   background: color-mix(in srgb, var(--bg) var(--scrim), transparent);
 
