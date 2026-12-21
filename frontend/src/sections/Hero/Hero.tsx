@@ -28,6 +28,8 @@ export function Hero() {
           <span>{profile.availability}</span>
           <span className="hero__divider" aria-hidden="true" />
           <span>{profile.location}</span>
+          <span className="hero__divider" aria-hidden="true" />
+          <span>§24 Work Permit · No Sponsorship</span>
         </p>
         <p className="hero__greeting">Hi, I&rsquo;m</p>
         <h1 className="hero__name">

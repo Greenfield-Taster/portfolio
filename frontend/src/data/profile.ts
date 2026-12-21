@@ -7,9 +7,10 @@ export const profile: Profile = {
   tagline: 'Building React and Node applications',
   availability: 'Available for work',
   location: 'Ludwigshafen am Rhein, Germany',
-  intro: 'Full-stack developer who builds the whole product, end to end.',
+  workPermit: 'Germany §24 (Unrestricted, no visa sponsorship)',
+  intro: 'Product-minded Full-Stack Engineer shipping web apps end to end.',
   lede:
-    'For three years I’ve been the developer small businesses hire to build the whole thing — usually as the only engineer on the project. I take the brief myself, then ship every layer: the React storefront, the Node API behind it, the PostgreSQL schema under that, and the parts nobody notices until they fail — payment webhooks, OTP sign-in, delivery integrations, a support chat that reconnects on its own. I started in an agile team untangling a legacy codebase; today I hand clients products that survive real users.',
+    'With 3+ years of commercial experience across React, Next.js, TypeScript, Node.js, and PostgreSQL, I build production web applications from architecture and design systems to deployment. I started in an Agile product team modernizing a legacy travel platform and have since delivered 5+ commercial products end to end — covering e-commerce backends, payment webhooks, OAuth/OTP authentication, multi-carrier logistics, and real-time WebSocket interfaces.',
   email: 'horbachova.site@gmail.com',
   linkedin: 'https://www.linkedin.com/in/anastasiia-horbachova',
   github: 'https://github.com/Greenfield-Taster',
@@ -18,7 +19,7 @@ export const profile: Profile = {
   education: [
     {
       school: 'National University «Zaporizhzhia Polytechnic»',
-      degree: 'B.Sc. Software Engineering',
+      degree: 'B.Sc. Software Engineering (Remote / Part-time · Full-time available)',
       years: '2024 – 2027',
     },
     {
@@ -28,8 +29,9 @@ export const profile: Profile = {
     },
   ],
   languages: [
-    { name: 'English', level: 'B2 — Duolingo certified' },
+    { name: 'English', level: 'Professional Working (B2+)' },
     { name: 'Ukrainian', level: 'Native' },
+    { name: 'German', level: 'Beginner (actively learning)' },
   ],
   years: '3+',
   companies: 1,

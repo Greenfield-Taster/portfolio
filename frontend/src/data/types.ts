@@ -26,7 +26,12 @@ export interface Project {
   highlights: string[]
   stack: string[]
   status: ProjectStatus
-  links: { live?: string; repo?: string; npm?: string }
+  links: {
+    live?: string
+    repo?: string
+    npm?: string
+    extra?: { label: string; href: string }[]
+  }
 }
 
 export type StackLevel = 'expert' | 'advanced'
@@ -48,6 +53,7 @@ export interface Profile {
   tagline: string
   availability: string
   location: string
+  workPermit: string
   intro: string
   lede: string
   email: string

@@ -9,9 +9,10 @@ describe('About', () => {
     expect(screen.getByText(profile.lede)).toBeInTheDocument()
   })
 
-  it('states the English level, because recruiters look for it', () => {
+  it('states the English level and work permit, because recruiters look for them', () => {
     render(<About />)
-    expect(screen.getByText(/B2 — Duolingo certified/)).toBeInTheDocument()
+    expect(screen.getByText(/Professional Working \(B2\+\)/)).toBeInTheDocument()
+    expect(screen.getByText(/Germany §24/)).toBeInTheDocument()
   })
 
   it('states her current location in Germany', () => {

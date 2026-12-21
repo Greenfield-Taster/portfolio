@@ -10,6 +10,7 @@ function Str({ children }: { children: string }) {
 export function About() {
   const english = profile.languages.find((language) => language.name === 'English')
   const ukrainian = profile.languages.find((language) => language.name === 'Ukrainian')
+  const german = profile.languages.find((language) => language.name === 'German')
 
   return (
     <Section id="about" eyebrow="About" title="About me" lede={profile.intro}>
@@ -21,10 +22,12 @@ export function About() {
               <span className="about__code-key">const</span> anastasiia = {'{'}{'\n'}
               {'  '}available: <span className="about__code-bool">true</span>,{'\n'}
               {'  '}location: <Str>{profile.location}</Str>,{'\n'}
-              {'  '}focus: <Str>React &amp; Node</Str>,{'\n'}
+              {'  '}workPermit: <Str>{profile.workPermit}</Str>,{'\n'}
+              {'  '}focus: <Str>React, Next.js &amp; Node</Str>,{'\n'}
               {'  '}languages: {'{'}{'\n'}
               {english && <>{'    '}english: <Str>{english.level}</Str>,{'\n'}</>}
               {ukrainian && <>{'    '}ukrainian: <Str>{ukrainian.level}</Str>,{'\n'}</>}
+              {german && <>{'    '}german: <Str>{german.level}</Str>,{'\n'}</>}
               {'  }'},{'\n'}
               {'}'}
             </code>

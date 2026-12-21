@@ -97,7 +97,7 @@ export function Contact() {
         </div>
         <p className="contact__close">Bring the brief — I&rsquo;ll take it from there.</p>
         <p className="contact__note">
-          {profile.availability}: full-time roles and project work. Based in {profile.location}.
+          {profile.availability}: full-time roles (remote or hybrid). Based in {profile.location} — {profile.workPermit}.
         </p>
       </div>
     </Section>
