@@ -40,8 +40,9 @@ describe('rolesNewestFirst', () => {
     expect(rolesNewestFirst()).toHaveLength(roles.length)
   })
 
-  it('puts the current role first, even from reversed input', () => {
-    expect(rolesNewestFirst([...roles].reverse())[0].end).toBeNull()
+  it('puts an ongoing role first when present, even from reversed input', () => {
+    const ongoing: Role = { ...roles[0], id: 'ongoing', end: null }
+    expect(rolesNewestFirst([...roles, ongoing].reverse())[0].end).toBeNull()
   })
 
   it('sorts by start date descending, even from reversed input', () => {

@@ -28,9 +28,9 @@ describe('Experience', () => {
     })
   })
 
-  it('marks an ongoing role as Present', () => {
+  it('formats the newest role period accurately', () => {
     render(<Experience />)
-    expect(screen.getByText(/Jul 2026 — Present/)).toBeInTheDocument()
+    expect(screen.getByText(/Jul 2026 — Sep 2026/)).toBeInTheDocument()
   })
 
   it('shows every highlight of every role without asking the reader to open anything', () => {

@@ -4,11 +4,11 @@ export const roles: Role[] = [
   {
     id: 'kryla-nadii',
     company: 'Kryla Nadii',
-    context: 'Education & Rehabilitation Centre',
+    context: 'Contract · Education & Rehabilitation Centre',
     title: 'Frontend Developer',
     location: 'Fastiv, Ukraine',
     start: '2026-07',
-    end: null,
+    end: '2026-09',
     summary:
       'Sole developer of the public website of a special-education and rehabilitation centre, from requirements through to deployment.',
     highlights: [
@@ -21,7 +21,7 @@ export const roles: Role[] = [
   {
     id: 'just-sleep',
     company: 'Just Sleep',
-    context: 'E-commerce Platform',
+    context: 'Contract · E-commerce Platform',
     title: 'Full-Stack Developer',
     location: 'Kyiv, Ukraine',
     start: '2025-09',
@@ -40,7 +40,7 @@ export const roles: Role[] = [
   {
     id: 'biosafe',
     company: 'BioSafe',
-    context: 'Medical & Veterinary Lab Consulting',
+    context: 'Contract · Medical & Veterinary Lab Consulting',
     title: 'Full-Stack Developer',
     location: 'Zaporizhzhia',
     start: '2025-07',
@@ -57,7 +57,7 @@ export const roles: Role[] = [
   {
     id: 'td-capital-market',
     company: 'TD Capital Market',
-    context: 'Construction Company',
+    context: 'Contract · Construction Company',
     title: 'Frontend Developer',
     location: 'Kyiv, Ukraine',
     start: '2025-04',
@@ -73,7 +73,7 @@ export const roles: Role[] = [
   {
     id: 'cryptobit',
     company: 'Cryptobit',
-    context: 'Cryptocurrency Exchange Platform',
+    context: 'Contract · Cryptocurrency Exchange Platform',
     title: 'Full-Stack Developer',
     location: 'Kyiv, Ukraine',
     start: '2025-01',
