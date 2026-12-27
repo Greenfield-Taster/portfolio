@@ -52,7 +52,10 @@ export function ToolMarquee() {
   return (
     <div className="marquee" data-testid="tool-marquee">
       {rows.map((items, index) => (
-        <div key={index} className="marquee__lane">
+        <div
+          key={index}
+          className={`marquee__lane${reduced ? ' marquee__lane--static' : ''}`}
+        >
           {reduced ? (
             <Row items={items} />
           ) : (

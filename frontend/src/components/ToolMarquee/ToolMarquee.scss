@@ -1,3 +1,6 @@
+$edge-fade: clamp(44px, 7%, 76px);
+$glow-room: var(--space-6);
+
 .marquee {
   display: flex;
   flex-direction: column;
@@ -7,32 +10,44 @@
   &__lane {
     position: relative;
     overflow: hidden;
-    contain: paint;
+    padding-block: $glow-room;
+    margin-block: calc(-1 * #{$glow-room});
+    pointer-events: none;
+    -webkit-mask-image: linear-gradient(
+      to right,
+      transparent 0,
+      transparent 4px,
+      #000 $edge-fade,
+      #000 calc(100% - #{$edge-fade}),
+      transparent calc(100% - 4px),
+      transparent 100%
+    );
+    mask-image: linear-gradient(
+      to right,
+      transparent 0,
+      transparent 4px,
+      #000 $edge-fade,
+      #000 calc(100% - #{$edge-fade}),
+      transparent calc(100% - 4px),
+      transparent 100%
+    );
 
-    &::before,
-    &::after {
-      content: '';
-      position: absolute;
-      inset-block: 0;
-      width: 48px;
-      z-index: 1;
-      pointer-events: none;
-    }
+    &:has(:hover) { z-index: 1; }
 
-    &::before {
-      left: 0;
-      background: linear-gradient(to right, var(--bg), transparent);
-    }
-
-    &::after {
-      right: 0;
-      background: linear-gradient(to left, var(--bg), transparent);
+    &--static {
+      overflow: visible;
+      padding-block: 0;
+      margin-block: 0;
+      pointer-events: auto;
+      -webkit-mask-image: none;
+      mask-image: none;
     }
   }
 
   &__track {
     display: flex;
     width: max-content;
+    pointer-events: auto;
 
     &--forth { animation: marquee-forth 100s linear infinite; }
     &--back { animation: marquee-back 90s linear infinite; }
